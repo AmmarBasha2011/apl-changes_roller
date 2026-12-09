@@ -1,20 +1,20 @@
 {
-  "name": "changes_roller",
-  "package": "changes-roller",
-  "version": "1.0.0",
-  "title": "مكتبة changes_roller — مكتبة roller للغة APL للغة APL",
-  "description": "مكتبة roller للغة APL. كلمات عربية للغة APL تلف حزمة roller.",
-  "entry": "changes_roller_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "changes-roller"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "changes_roller"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-changes_roller"
+ "name": "changes_roller",
+ "package": "changes-roller",
+ "version": "1.0.0",
+ "title": "مكتبة changes_roller للغة APL",
+ "description": "مكتبة roller للغة APL. كلمات عربية للغة APL تلف حزمة roller.",
+ "entry": "changes_roller_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "changes-roller"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "changes_roller"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-changes_roller"
 }
